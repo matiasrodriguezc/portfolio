@@ -34,6 +34,50 @@ document.addEventListener("DOMContentLoaded", () => {
   const visibility = new Map();
   let activeSlide = null;
 
+  // ========== STAGGERED REVEAL ==========
+  // Each slide's content enters one piece after another when the slide is
+  // reached, instead of every block appearing at once. Lists and brand boards
+  // are split into their children so their items cascade too. Each piece gets
+  // its own delay in --t; the CSS plays it when the slide gains .is-seen.
+  const SPLIT_SELECTOR = "ul, ol, .facts, .about__copy";
+  const BLOCK_STEP = 110;
+  const ITEM_STEP = 55;
+  const MAX_DELAY = 1300;
+
+  function revealUnitsOf(el) {
+    if (el.matches(SPLIT_SELECTOR) && el.children.length > 1) {
+      return { units: [...el.children], step: ITEM_STEP };
+    }
+    const board = el.querySelector(":scope > .board");
+    // The card itself fades in first, then its contents one by one
+    if (board) return { units: [board, ...board.children], step: BLOCK_STEP };
+    return { units: [el], step: BLOCK_STEP };
+  }
+
+  // Columns (text / brand board) cascade side by side, the later one slightly behind
+  const COLUMN_OFFSET = 240;
+
+  slides.forEach((slide) => {
+    const body = slide.querySelector(".slide__body");
+    const columns = body ? [...body.children] : [slide];
+    const reveals = [...slide.querySelectorAll(".reveal")];
+
+    columns.forEach((column, index) => {
+      let delay = index * COLUMN_OFFSET;
+      reveals.filter((el) => column.contains(el)).forEach((el) => {
+        const { units, step } = revealUnitsOf(el);
+        if (units[0] !== el) el.classList.add("reveal--split");
+        units.forEach((unit) => {
+          unit.classList.add("reveal-item");
+          unit.style.setProperty("--t", `${Math.min(delay, MAX_DELAY)}ms`);
+          delay += step;
+        });
+        // A little breathing room after a list before the next block
+        if (step === ITEM_STEP) delay += BLOCK_STEP - ITEM_STEP;
+      });
+    });
+  });
+
   function activateSlide(slide) {
     if (slide === activeSlide) return;
     if (activeSlide) activeSlide.classList.remove("is-active");
@@ -55,7 +99,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const slideObserver = new IntersectionObserver(
     (entries) => {
-      entries.forEach((entry) => visibility.set(entry.target, entry.intersectionRatio));
+      entries.forEach((entry) => {
+        visibility.set(entry.target, entry.intersectionRatio);
+      });
 
       let bestSlide = null;
       let bestRatio = 0;
@@ -67,8 +113,12 @@ document.addEventListener("DOMContentLoaded", () => {
       });
 
       // During a chapter animation the target slide is already active
-      if (isAnimating) return;
-      if (bestSlide && bestRatio >= 0.5) activateSlide(bestSlide);
+      if (!isAnimating && bestSlide && bestRatio >= 0.5) activateSlide(bestSlide);
+
+      // Once a slide is fully out of view, rewind it so it cascades in again next time
+      visibility.forEach((ratio, slide) => {
+        if (ratio === 0 && slide !== activeSlide) slide.classList.remove("is-seen");
+      });
     },
     { threshold: [0, 0.25, 0.5, 0.75, 1] },
   );

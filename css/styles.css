@@ -1249,17 +1249,28 @@ button,
   color: var(--ink);
 }
 
-/* Reveal on slide activation */
-.js .reveal {
+/* Reveal on slide activation: pieces cascade in one after another, each with
+   its own delay in --t (set by main.js). Leaving a slide hides them instantly,
+   so they play again on the next visit. `translate` is used instead of
+   `transform` so elements keep their own rotations and hover transforms. */
+.js .reveal,
+.js .reveal-item {
   opacity: 0;
-  transform: translateY(1rem);
-  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
-  transition-delay: calc(var(--d, 0) * 45ms);
+  translate: 0 1.1rem;
 }
 
-.js .is-seen .reveal {
+.js .reveal.reveal--split {
   opacity: 1;
-  transform: none;
+  translate: none;
+}
+
+.js .is-seen .reveal,
+.js .is-seen .reveal-item {
+  opacity: 1;
+  translate: none;
+  transition:
+    opacity 0.6s var(--ease) var(--t, 0ms),
+    translate 0.8s var(--ease) var(--t, 0ms);
 }
 
 /* ---------- Typography primitives ---------- */
@@ -5296,5 +5307,12 @@ button,
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+
+  /* No cascade either: everything shows at once, without movement */
+  .js .reveal,
+  .js .reveal-item {
+    translate: none;
+    transition-delay: 0s !important;
   }
 }
