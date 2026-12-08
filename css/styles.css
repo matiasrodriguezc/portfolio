@@ -4849,7 +4849,8 @@ button,
   }
 
   .contact-list a {
-    grid-template-columns: 4rem minmax(0, 1fr) auto;
+    grid-template-columns: 1.5rem 4.2rem minmax(0, 1fr) auto;
+    gap: 0.6rem;
   }
 
   .creds-groups {
@@ -4979,6 +4980,309 @@ button,
     max-width: 38cqw;
     font-size: 4.6cqw;
   }
+}
+
+/* ==========================================================================
+   Cover — painted canvas (abstract brushwork, no boxes)
+   The binder becomes the painting itself: a plaster field with a charcoal
+   stroke, ragged edges from an SVG displacement filter. Rings, tape, paper
+   pages and card shapes are dropped or made organic. Logos and brand
+   elements elsewhere are untouched.
+   ========================================================================== */
+.binder {
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+  isolation: isolate;
+}
+
+.binder::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 625' preserveAspectRatio='none'><defs><filter id='e' x='-5%' y='-5%' width='110%' height='110%'><feTurbulence type='fractalNoise' baseFrequency='0.006 0.11' numOctaves='3' seed='7' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='38' xChannelSelector='R' yChannelSelector='G' result='a'/><feTurbulence type='fractalNoise' baseFrequency='0.015 0.02' numOctaves='2' seed='11' result='m'/><feDisplacementMap in='a' in2='m' scale='30' xChannelSelector='G' yChannelSelector='R'/></filter><filter id='d'><feTurbulence type='fractalNoise' baseFrequency='0.5 0.004' numOctaves='3' seed='2' result='s'/><feColorMatrix in='s' type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -3 1.7'/><feComposite in='SourceGraphic' operator='in'/></filter></defs><g filter='url(%23e)'><rect x='40' y='40' width='920' height='545' fill='%23e8e4dc'/><path d='M40 40 H470 L500 120 L462 215 L506 330 L468 430 L504 585 H40 Z' fill='%23161616'/><path d='M40 40 H250 L282 200 L240 360 L276 585 H40 Z' fill='%232e2e2e' opacity='.5'/><path d='M600 40 H640 L632 585 H596 Z' fill='%23cbc2b0' opacity='.55'/><rect x='40' y='40' width='920' height='545' fill='%23ffffff' opacity='.14' filter='url(%23d)'/></g></svg>") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.binder__pages {
+  overflow: visible;
+}
+
+.binder__page--left,
+.binder__page--right {
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+/* Rings are a binder cue: removed */
+.binder__rings {
+  display: none;
+}
+
+/* Title stays as the key art; Port sits on the charcoal stroke */
+.binder__port {
+  color: #f2eee7;
+}
+
+.binder__folio {
+  color: #111111;
+}
+
+/* Role labels become organic dabs instead of tape strips */
+.binder__role,
+.binder__pill {
+  border-radius: 58% 42% 52% 48% / 46% 56% 44% 54%;
+  box-shadow: none;
+}
+
+.binder__role--1 {
+  background: #7f93a9;
+}
+
+.binder__role--2 {
+  background: #141414;
+}
+
+/* Contact sits on the charcoal stroke as plain light text */
+.binder__card {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  color: #f2eee7;
+  transform: none;
+}
+
+/* Photo is cut by a brush-shaped mask, not a polaroid frame */
+.binder__photo {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  --rot: 3deg;
+}
+
+.binder__photo img {
+  -webkit-mask: var(--paint-photo) center / 100% 100% no-repeat;
+          mask: var(--paint-photo) center / 100% 100% no-repeat;
+}
+
+.binder__photo figcaption {
+  position: static;
+  margin-top: 0.8cqw;
+  text-align: left;
+  color: #141414;
+}
+
+.binder__photo .clip {
+  display: none;
+}
+
+/* Index links: plain text, no tabs */
+.binder__tabs a {
+  background: none;
+  color: #141414;
+  box-shadow: none;
+}
+
+@media screen and (max-width: 640px) {
+  .binder::before {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 1000' preserveAspectRatio='none'><defs><filter id='e' x='-5%' y='-5%' width='110%' height='110%'><feTurbulence type='fractalNoise' baseFrequency='0.06 0.012' numOctaves='4' seed='9' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='30' xChannelSelector='R' yChannelSelector='G'/></filter><filter id='d'><feTurbulence type='fractalNoise' baseFrequency='0.5 0.004' numOctaves='3' seed='3' result='s'/><feColorMatrix in='s' type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -3 1.7'/><feComposite in='SourceGraphic' operator='in'/></filter></defs><g filter='url(%23e)'><rect x='40' y='40' width='520' height='920' fill='%23e8e4dc'/><path d='M40 40 H560 V496 L520 508 L470 492 L400 510 L330 494 L260 508 L190 492 L120 506 L40 496 Z' fill='%23161616'/><path d='M40 40 H560 V200 L500 240 L40 214 Z' fill='%232e2e2e' opacity='.5'/><rect x='40' y='40' width='520' height='920' fill='%23ffffff' opacity='.12' filter='url(%23d)'/></g></svg>");
+  }
+
+  /* Open a gap at the stroke edge so neither half of the title crosses it */
+  .binder__port {
+    padding-bottom: 0.12em;
+  }
+
+  .binder__folio {
+    padding-top: 0.2em;
+  }
+
+  .binder__role--2 {
+    top: 47%;
+  }
+}
+
+/* ==========================================================================
+   Case chapters — painted board
+   Each brand board keeps its own tokens (logo, colors, type). Only the
+   surface changes: a brushed canvas with ragged edges instead of a ruled box.
+   ========================================================================== */
+:root {
+  /* Wide vertical brush band with dry-brush streaks (used as a mask) */
+  --paint-stroke: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'><defs><filter id='e' x='-10%' y='-10%' width='120%' height='120%'><feTurbulence type='fractalNoise' baseFrequency='0.02 0.012' numOctaves='4' seed='4' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='50' xChannelSelector='R' yChannelSelector='G' result='a'/><feTurbulence type='fractalNoise' baseFrequency='0.06 0.002' numOctaves='4' seed='8' result='s'/><feColorMatrix in='s' type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -1.6 1.5' result='m'/><feComposite in='a' in2='m' operator='in'/></filter></defs><g filter='url(%23e)'><path d='M90 -30 H400 L432 150 L396 320 L440 470 L408 630 H112 L80 430 L120 260 L70 110 Z' fill='white'/><path d='M858 -30 H898 L910 300 L888 630 H848 L870 300 Z' fill='white' opacity='.7'/></g></svg>");
+  /* Rectangle with brushed edges (used as a mask on brand boards) */
+  --paint-edge: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1000' preserveAspectRatio='none'><filter id='r' x='-5%' y='-5%' width='110%' height='110%'><feTurbulence type='fractalNoise' baseFrequency='0.01 0.08' numOctaves='3' seed='3' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='24' xChannelSelector='R' yChannelSelector='G'/></filter><rect x='14' y='14' width='972' height='972' fill='white' filter='url(%23r)'/></svg>");
+  /* Tapered, uneven brush line (replaces hairline rules) */
+  --paint-line: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 12' preserveAspectRatio='none'><filter id='r' x='0' y='-50%' width='100%' height='200%'><feTurbulence type='fractalNoise' baseFrequency='0.02 0.4' numOctaves='2' seed='5' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='5' xChannelSelector='R' yChannelSelector='G' result='a'/><feTurbulence type='fractalNoise' baseFrequency='0.08 0.9' numOctaves='2' seed='2' result='s'/><feColorMatrix in='s' type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -1.6 1.9' result='m'/><feComposite in='a' in2='m' operator='in'/></filter><path d='M0 6.5 C120 4.5 260 4 500 4.5 S880 4 1000 6 L1000 7 C860 8.5 600 8 400 8 S80 8.5 0 7.5 Z' fill='white' filter='url(%23r)'/></svg>");
+  /* Photo cut as a brush mark */
+  --paint-photo: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><filter id='r'><feTurbulence type='fractalNoise' baseFrequency='.03 .12' numOctaves='3' seed='4'/><feDisplacementMap in='SourceGraphic' scale='34'/></filter><rect x='18' y='18' width='264' height='364' fill='white' filter='url(%23r)'/></svg>");
+  /* One abstract painter per chapter (masks, painted in each slide's own ink) */
+  --paint-kline: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'><defs><filter id='e' x='-10%' y='-10%' width='120%' height='120%'><feTurbulence type='fractalNoise' baseFrequency='0.03 0.03' numOctaves='4' seed='4' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='34' xChannelSelector='R' yChannelSelector='G' result='a'/><feTurbulence type='fractalNoise' baseFrequency='0.004 0.08' numOctaves='4' seed='6' result='s'/><feColorMatrix in='s' type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -1.2 1.6' result='m'/><feComposite in='a' in2='m' operator='in'/></filter></defs><g filter='url(%23e)' fill='none' stroke='white' stroke-linecap='butt'><path d='M190 -40 L176 640' stroke-width='92'/><path d='M40 150 C200 132 380 140 560 120' stroke-width='64'/><path d='M120 560 C240 420 360 300 520 40' stroke-width='78'/><path d='M890 -40 L905 640' stroke-width='30' opacity='.8'/></g></svg>");
+  --paint-soulages: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'><defs><filter id='e' x='-10%' y='-10%' width='120%' height='120%'><feTurbulence type='fractalNoise' baseFrequency='0.012 0.04' numOctaves='4' seed='4' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='44' xChannelSelector='R' yChannelSelector='G' result='a'/><feTurbulence type='fractalNoise' baseFrequency='0.002 0.22' numOctaves='4' seed='3' result='s'/><feColorMatrix in='s' type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -1.4 1.35' result='m'/><feComposite in='a' in2='m' operator='in'/></filter></defs><g filter='url(%23e)'><rect x='70' y='-40' width='430' height='680' fill='white'/><rect x='860' y='-40' width='70' height='680' fill='white' opacity='.7'/></g></svg>");
+  --paint-rothko: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'><defs><filter id='b' x='-20%' y='-20%' width='140%' height='140%'><feTurbulence type='fractalNoise' baseFrequency='0.02' numOctaves='3' seed='2' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='30' xChannelSelector='R' yChannelSelector='G' result='a'/><feGaussianBlur in='a' stdDeviation='14'/></filter></defs><g filter='url(%23b)'><rect x='70' y='50' width='470' height='250' fill='white'/><rect x='70' y='335' width='470' height='215' fill='white' opacity='.55'/></g></svg>");
+  --paint-twombly: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'><defs><filter id='e' x='-10%' y='-10%' width='120%' height='120%'><feTurbulence type='fractalNoise' baseFrequency='0.05' numOctaves='2' seed='5' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='10' xChannelSelector='R' yChannelSelector='G'/></filter></defs><g filter='url(%23e)' fill='none' stroke='white' stroke-linecap='round' stroke-linejoin='round'><path d='M69 158 L68 175 L66 188 L63 195 L59 196 L55 189 L53 176 L53 159 L54 141 L58 124 L64 109 L71 100 L79 96 L86 99 L93 106 L98 117 L102 130 L104 142 L105 153 L105 162 L104 166 L104 168 L103 165 L103 161 L104 154 L105 147 L108 139 L110 132 L114 125 L118 120 L123 117 L128 116 L132 117 L137 121 L141 128 L145 136 L147 146 L148 155 L148 163 L147 169 L145 170 L143 166 L141 157 L141 143 L142 127 L145 109 L150 93 L156 80 L164 72 L173 71 L181 77 L188 89 L193 106 L197 124 L197 142 L196 157 L194 167 L190 170 L187 167 L184 157 L183 144 L184 128 L186 111 L190 97 L196 86 L202 79 L208 77 L214 79 L220 85 L224 92 L227 101 L229 109 L231 116 L231 121 L231 124 L232 125 L232 124 L232 120 L233 115 L234 108 L236 100 L238 91 L242 83 L246 76 L251 71 L257 70 L263 72 L269 79 L274 89 L277 102 L279 116 L279 130 L278 140 L275 146 L272 147 L269 140 L267 128 L266 112 L268 93 L272 74 L278 58 L285 48 L294 43 L302 46 L310 55 L316 70 L321 87 L323 105 L323 122 L322 134 L320 142 L318 144 L315 140 L314 133 L314 123 L316 112 L319 101 L323 92 L327 86 L332 83 L338 84 L342 86 L347 91 L351 98 L354 105 L356 113 L358 121 L359 128 L360 133 L360 137 L359 138 L359 136 L359 132 L360 124 L361 114 L364 103 L368 93 L374 85 L380 81 L387 81 L395 87 L401 99 L406 114 L409 133 L410 151 L409 167 L407 179 L403 184 L399 183 L396 175 L394 161 L394 143 L397 125 L401 108 L408 95 L415 87 L423 86 L431 91 L438 101 L443 114 L446 129 L448 144 L448 156 L448 164 L446 169 L445 169 L445 166 L445 161 L445 153 L447 145 L450 138 L453 131 L457 126 L462 123 L466 121 L471 122 L476 125' stroke-width='3.2'/><path d='M110 550 L109 565 L107 574 L104 577 L101 574 L100 566 L100 554 L101 540 L104 527 L108 515 L113 506 L119 500 L125 498 L131 498 L136 502 L141 507 L145 514 L148 521 L150 529 L152 535 L153 540 L153 544 L153 544 L152 542 L152 536 L153 526 L154 514 L157 500 L161 486 L167 475 L175 467 L183 464 L191 468 L199 477 L205 492 L209 511 L211 531 L211 549 L209 562 L205 569 L200 569 L197 560 L194 545 L194 524 L196 502 L201 481 L207 464 L216 452 L225 448 L234 451 L242 460 L248 473 L253 489 L255 505 L256 518 L256 529 L255 534 L254 536 L253 533 L253 527 L254 519 L255 510 L258 501 L262 493 L266 486 L271 482 L277 480 L282 480 L288 483 L293 488 L297 496 L301 506 L303 516 L305 527 L305 536 L304 542 L302 544 L301 541 L299 533 L299 520 L301 504 L304 486 L310 470 L317 458 L326 452 L336 452 L345 460 L353 475 L359 495 L362 518 L363 540 L362 559 L359 571 L355 577 L351 574 L348 565 L346 550 L347 532 L350 514 L355 498 L362 486 L370 480 L377 479 L385 484 L391 492 L396 504 L400 516 L402 528 L404 538 L404 546 L404 550 L404 552 L404 551 L405 548 L406 542 L407 535 L410 528 L413 520 L417 513 L422 507 L428 504 L434 503' stroke-width='4'/><path d='M607 558 L609 561 L610 564 L611 565 L612 565 L614 563 L615 560 L617 556 L619 551 L622 545 L625 540 L629 535 L633 532 L638 530 L643 532 L648 536 L652 542 L656 550 L658 560 L660 569 L660 577 L659 582 L658 583 L657 579 L657 572 L657 562 L659 550 L662 537 L667 526 L673 518 L680 514 L686 515 L693 521 L698 530 L703 541 L705 553 L707 565 L707 574 L707 579 L706 581 L706 580 L706 575 L707 569 L709 561 L711 554 L715 548 L719 543 L723 541 L728 540 L732 542 L736 545 L740 549 L743 554 L746 559 L748 564 L750 568 L752 572 L753 575 L754 575 L754 574 L755 572 L757 567 L759 560 L761 553 L765 546 L770 540 L775 536 L781 536 L786 539 L792 546 L796 555 L800 567 L802 579 L803 590 L802 598 L801 603 L799 602 L798 598 L798 589 L798 577 L801 565 L805 553 L810 543 L816 537 L822 535 L828 538 L834 544 L839 552 L842 562 L845 571 L846 580 L847 586 L847 589 L847 590 L848 588 L849 584 L850 579 L852 574 L855 569 L858 564 L862 560 L866 558 L870 556 L874 557 L878 558 L882 561 L886 566 L889 571 L891 577 L893 583 L894 587 L894 590 L895 591 L895 588 L895 583 L896 575 L898 565 L901 554 L905 544 L911 537 L917 533 L923 533 L930 537 L935 546 L940 557 L943 570 L944 582 L944 592 L943 598 L942 600 L940 598 L940 591 L940 581 L941 570 L944 558 L948 548 L953 541 L959 536' stroke-width='2.6' opacity='.8'/></g></svg>");
+  --paint-tapies: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'><defs><filter id='w' x='-10%' y='-10%' width='120%' height='120%'><feTurbulence type='fractalNoise' baseFrequency='0.02 0.02' numOctaves='4' seed='4' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='40' xChannelSelector='R' yChannelSelector='G' result='a'/><feTurbulence type='fractalNoise' baseFrequency='0.06 0.06' numOctaves='4' seed='9' result='s'/><feColorMatrix in='s' type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.2 1.6' result='m'/><feComposite in='a' in2='m' operator='in'/></filter><filter id='x' x='-10%' y='-10%' width='120%' height='120%'><feTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='3' seed='3' result='n'/><feDisplacementMap in='SourceGraphic' in2='n' scale='16' xChannelSelector='R' yChannelSelector='G'/></filter></defs><rect x='520' y='-40' width='440' height='680' fill='white' opacity='.65' filter='url(%23w)'/><g filter='url(%23x)' fill='none' stroke='white' stroke-linecap='round'><path d='M600 90 L880 470' stroke-width='18'/><path d='M880 110 L610 500' stroke-width='14'/><path d='M70 520 L130 528 M80 545 L150 540 M60 570 L120 575' stroke-width='5' opacity='.8'/></g></svg>");
+}
+
+/* Every content slide gets a faint brush band painted in its own ink, so it
+   reads light-on-dark or dark-on-light in any brand theme */
+.slide:not(.cover) > .slide__body {
+  position: relative;
+  z-index: 1;
+}
+
+.slide:not(.cover)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: var(--ink);
+  opacity: 0.07;
+  -webkit-mask: var(--paint-stroke) center / 100% 100% no-repeat;
+          mask: var(--paint-stroke) center / 100% 100% no-repeat;
+}
+
+/* Mirror the band on alternate slides so the chapters don't repeat */
+.h-track .slide:nth-child(even)::before {
+  transform: scaleX(-1);
+}
+
+/* Each chapter borrows the gesture of a different abstract painter:
+   About — Rothko's soft stacked fields; Experience — Kline's black bars;
+   Projects — Soulages' knife-striated black; Skills — Twombly's graphite
+   loops; Contact — a Tàpies matter wall with an incised X. */
+#about .slide {
+  --paint-stroke: var(--paint-rothko);
+}
+
+#experience .slide {
+  --paint-stroke: var(--paint-kline);
+}
+
+#projects .slide {
+  --paint-stroke: var(--paint-soulages);
+}
+
+#skills .slide {
+  --paint-stroke: var(--paint-twombly);
+}
+
+#contact .slide {
+  --paint-stroke: var(--paint-tapies);
+}
+
+#about .slide::before {
+  opacity: 0.09;
+}
+
+/* The scribbles stay beside the titles, away from the lists on the right */
+#skills .slide::before {
+  opacity: 0.12;
+  transform: none;
+}
+
+/* Brand boards keep their own background, border accents and logos;
+   only the outline becomes brushed */
+.board {
+  border-color: transparent;
+  box-shadow: none;
+  -webkit-mask: var(--paint-edge) center / 100% 100% no-repeat;
+          mask: var(--paint-edge) center / 100% 100% no-repeat;
+}
+
+/* Hairline rules become brush lines */
+.index,
+.contact-list,
+.slide:not([data-theme="cambridge"]) .creds {
+  position: relative;
+  border-top-color: transparent;
+}
+
+.index li,
+.contact-list li,
+.slide:not([data-theme="cambridge"]) .creds li,
+.sheet__head,
+.about__name {
+  position: relative;
+  border-bottom-color: transparent;
+}
+
+.index::before,
+.contact-list::before,
+.slide:not([data-theme="cambridge"]) .creds::before,
+.index li::after,
+.contact-list li::after,
+.slide:not([data-theme="cambridge"]) .creds li::after,
+.sheet__head::after,
+.about__name::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: color-mix(in srgb, var(--ink) 30%, transparent);
+  -webkit-mask: var(--paint-line) center / 100% 100% no-repeat;
+          mask: var(--paint-line) center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.index::before,
+.contact-list::before,
+.slide:not([data-theme="cambridge"]) .creds::before {
+  top: -3px;
+}
+
+.index li::after,
+.contact-list li::after,
+.slide:not([data-theme="cambridge"]) .creds li::after,
+.sheet__head::after,
+.about__name::after {
+  bottom: -3px;
+}
+
+/* Alternate the stroke direction so lines don't repeat identically */
+.index li:nth-child(even)::after,
+.contact-list li:nth-child(even)::after,
+.slide:not([data-theme="cambridge"]) .creds li:nth-child(even)::after {
+  transform: scaleX(-1);
+}
+
+/* About: the portrait is a brush mark, not a polaroid */
+.about .polaroid {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.about .polaroid img {
+  -webkit-mask: var(--paint-photo) center / 100% 100% no-repeat;
+          mask: var(--paint-photo) center / 100% 100% no-repeat;
+}
+
+.about .clip {
+  display: none;
+}
+
+.about .paper-word {
+  padding: 0.18em 0.55em 0.12em;
+  border-radius: 58% 42% 52% 48% / 46% 56% 44% 54%;
+  box-shadow: none;
+}
+
+/* ==========================================================================
+   Contact — social icons before each label
+   ========================================================================== */
+.contact-list a {
+  grid-template-columns: 2.2rem 6rem minmax(0, 1fr) auto;
+}
+
+.contact-list__icon {
+  font-size: 1.25rem;
+  color: var(--ink);
+  text-align: center;
 }
 
 @media (prefers-reduced-motion: reduce) {
