@@ -1859,6 +1859,73 @@ button,
   color: var(--muted);
 }
 
+/* Positioning statement under the name */
+.about__lead {
+  max-width: 36rem;
+  margin: clamp(0.8rem, 2vh, 1.2rem) 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 0.9vw + 0.8rem, 1.6rem);
+  line-height: 1.25;
+}
+
+.about__lead em {
+  color: var(--accent);
+}
+
+/* Short viewports: keep the about slide inside one screen */
+@media screen and (max-height: 800px) and (min-width: 769px) {
+  .about__copy {
+    gap: 0.45rem;
+  }
+
+  .about__copy p {
+    max-width: 44rem;
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+
+  .about__lead {
+    max-width: 44rem;
+    font-size: 1.15rem;
+  }
+
+  .proof strong {
+    font-size: 1.15rem;
+  }
+
+  .facts {
+    gap: 0.55rem 2rem;
+  }
+}
+
+/* Proof strip: four measured numbers */
+.proof {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+  max-width: 40rem;
+  margin: clamp(0.9rem, 2.2vh, 1.4rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.proof li {
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.68rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+
+.proof strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 1vw + 0.8rem, 1.7rem);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--ink, currentColor);
+}
+
 .facts {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3438,6 +3505,18 @@ button,
   font-weight: 700;
 }
 
+/* Highlighted credential in a full list: accent dot before the name */
+.creds:not(.creds--compact) li.is-key .creds__name::before {
+  content: "";
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  vertical-align: 0.12em;
+}
+
 /* ---------- Credential card (board key visual) ---------- */
 .credential-stack {
   position: relative;
@@ -4857,6 +4936,10 @@ button,
 
   .facts {
     grid-template-columns: 1fr;
+  }
+
+  .proof {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .contact-list a {

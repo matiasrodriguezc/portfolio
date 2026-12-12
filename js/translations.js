@@ -3,9 +3,9 @@
 const translations = {
   es: {
     // Meta
-    "meta.title": "Matías Rodríguez | AI Solutions Engineer",
+    "meta.title": "Matías Rodríguez | Senior AI Solutions Engineer · Forward Deployed",
     "meta.description":
-      "Portfolio de Matías Rodríguez Cárdenas, AI Solutions Engineer y Full Stack AI Engineer especializado en agentes autónomos, integraciones MCP y aplicaciones GenAI.",
+      "Matías Rodríguez Cárdenas, Senior AI Solutions Engineer con enfoque forward-deployed: sistemas agénticos, integraciones MCP, Claude Enterprise y evals para llevar la IA empresarial del primer caso de uso a producción con gobernanza.",
 
     // Navegación
     "nav.about": "Sobre mí",
@@ -24,8 +24,8 @@ const translations = {
     // Portada
     "cover.owner": "Matías Rodríguez Cárdenas",
     "cover.year": "Portfolio 2026",
-    "cover.role1": "AI Solutions Engineer",
-    "cover.role2": "Full Stack AI Engineer",
+    "cover.role1": "Senior AI Solutions Engineer",
+    "cover.role2": "Forward Deployed · Agentic AI",
     "cover.note": "bajá — cada capítulo tiene su propia identidad",
     "cover.caption": "Matías R.",
     "cover.place": "Buenos Aires, Argentina · Remoto",
@@ -33,12 +33,18 @@ const translations = {
     // Sobre mí
     "about.meta": "Saludos",
     "about.hello": "hola, soy",
+    "about.lead":
+      "Llevo la IA empresarial del <em>primer caso de uso</em> a <em>producción con gobernanza</em>.",
     "about.p1":
-      "Ingeniero en Sistemas e AI Engineer especializado en agentes autónomos, integraciones empresariales basadas en MCP y aplicaciones GenAI de punta a punta.",
+      "Senior AI Solutions Engineer con enfoque forward-deployed: me siento con el negocio, encuentro el flujo que conviene automatizar y entrego el agente, las integraciones y los guardrails para correrlo sobre datos reales.",
     "about.p2":
-      "Hoy lidero la adopción de IA y el desarrollo de agentes en Northbridge University, donde co-administro el despliegue institucional de Claude Enterprise y su capa de conectores MCP.",
+      "En Northbridge University co-administro Claude Enterprise en 30 sedes: SSO con Entra ID, conectores MCP sobre Microsoft 365, SharePoint y SurveyMonkey, y un Change Advisory Board para cada release de IA.",
     "about.p3":
-      "Combino Full Stack (Next.js, FastAPI) con arquitecturas de IA avanzadas (LangGraph, RAG, Tool Calling, MCP) y un enfoque de gobernanza primero: permisos acotados, releases con control de cambios y evaluación de comportamiento.",
+      "Cinco años de ingeniería en producción (Python, TypeScript, Next.js, FastAPI): no entrego una demo, entrego un sistema con evals, control de accesos y plan de rollback.",
+    "about.proof1": "<strong>86%</strong> menos esfuerzo en acreditación",
+    "about.proof2": "<strong>30</strong> sedes en Claude Enterprise",
+    "about.proof3": "<strong>+400%</strong> de cobertura del tutor IA",
+    "about.proof4": "<strong>96%</strong> más rápidas las consultas analíticas",
     "about.location.label": "Ubicación",
     "about.location": "Buenos Aires, Argentina",
     "about.availability.label": "Disponibilidad",
@@ -51,15 +57,15 @@ const translations = {
     "about.cv.en": "Inglés",
     "about.cv.href": "assets/CV-ES_Ingeniero_IA_FullStack_Matias_Rodriguez.pdf",
     "about.tape1": "Ing. en Sistemas",
-    "about.tape2": "AI Engineer",
-    "about.note": "agentes, MCP y GenAI con gobernanza",
+    "about.tape2": "Forward Deployed",
+    "about.note": "sistemas agénticos, con gobernanza",
 
     // Experiencia
     "exp.meta": "Experiencia",
     "exp.kicker": "Capítulo 01",
     "exp.title": "Experi<em>encia</em>",
     "exp.lead":
-      "Tres equipos, tres identidades. Recorré cada experiencia de forma horizontal: el portfolio adopta la marca de cada una.",
+      "Tres empresas, un mismo patrón: acercarme al negocio y entregar IA que sobrevive a producción. Recorré cada una de forma horizontal.",
     "exp.note": "arrastrá →",
 
     "exp1.kicker": "Experiencia · 01 / 03",
@@ -68,13 +74,15 @@ const translations = {
     "exp1.period": "2026 — Presente",
     "exp1.place": "Remoto",
     "exp1.b1":
-      "<strong>Plataforma MCP y agentes.</strong> Co-administro el despliegue institucional de Claude Enterprise. Desarrollé servidores MCP propios (SharePoint / Microsoft Graph, SurveyMonkey) y un workflow de n8n expuesto como conector MCP, más Skills reutilizables usadas por varios departamentos.",
+      "<strong>Plataforma de IA empresarial.</strong> Co-administro el despliegue de Claude Enterprise en 30 sedes: SSO/SAML con Microsoft Entra ID, políticas de conectores y permisos de herramientas, y 15 Skills propias. Lidero 2 de las 12 iniciativas estratégicas que sigue la dirección ejecutiva.",
     "exp1.b2":
-      "<strong>Gobernanza y guardrails.</strong> SSO/SAML con Microsoft Entra ID, políticas de permisos de herramientas a nivel organización y patrones de acceso acotado para evitar exposición de datos entre unidades.",
+      "<strong>Capa de integración MCP.</strong> Desarrollé un servidor MCP para SurveyMonkey e integré Microsoft 365 / SharePoint y n8n como conectores gobernados, para que los agentes trabajen con datos institucionales vivos, empezando por dashboards de evaluación de cursos armados a partir de 1.296 respuestas de encuestas.",
     "exp1.b3":
-      "<strong>Evaluación y releases.</strong> Apruebo los releases del AI Tutor Chatbot ante el Change Advisory Board: análisis de impacto, testing de comportamiento previo al deploy y rollouts por oleadas en Canvas.",
+      "<strong>Agentes a escala institucional.</strong> Diseñé los agentes de acreditación Teach-Out sobre 30 sedes, 698 programas y más de 27.000 registros de estudiantes, con aprobación humana en cada etapa. La dirección proyecta <strong>86% menos esfuerzo del personal y una entrega ~85% más rápida</strong> que el proceso manual.",
     "exp1.b4":
-      "<strong>Agentes en producción.</strong> Publiqué cuatro agentes en Copilot Studio / Power Automate con reporte de impacto en productividad; lidero la migración a Claude Agent SDK + Graph API.",
+      "<strong>Evals y gobernanza de releases.</strong> Goberné la expansión del Bay6 AI Tutor, <strong>con +400% de cobertura de cursos</strong> en releases aprobados por el CAB y <strong>34% de adopción estudiantil</strong>, y pruebo IA de proveedores con más de 120 casos. Mi auditoría de 211 transferencias de un piloto de voz mostró una brecha de completitud de <strong>57% contra 93%</strong> (p&lt;0,001).",
+    "exp1.b5":
+      "<strong>Agentes en producción.</strong> Puse en producción cuatro agentes en Copilot Studio / Power Automate que, según el comité ejecutivo, liberan <strong>la capacidad de ~2 personas a tiempo completo</strong>, y lidero su migración a Claude Agent SDK + Microsoft Graph.",
     "exp1.board": "Capa de conectores MCP",
 
     "exp2.kicker": "Experiencia · 02 / 03",
@@ -83,28 +91,30 @@ const translations = {
     "exp2.period": "2025",
     "exp2.place": "Remoto",
     "exp2.b1":
-      "<strong>Integración GenAI.</strong> Desarrollé el frontend y la integración de IA de una plataforma GovTech que genera respuestas automáticas a RFPs.",
+      "<strong>Núcleo generativo.</strong> Desarrollé la integración de IA y el frontend en Next.js / React de un SaaS GovTech que redacta respuestas a licitaciones públicas (RFP), el flujo central del producto.",
     "exp2.b2":
-      "<strong>Orquestación.</strong> Pipelines de generación de contenido con Vercel AI SDK, OpenAI GPT-4 y Zod para validar estrictamente el esquema de salida.",
+      "<strong>Generación con esquema.</strong> Diseñé pipelines de contenido con Vercel AI SDK y GPT-4 y salidas estructuradas validadas con Zod, para que cada sección generada se valide antes de que la lea una persona.",
     "exp2.b3":
-      "<strong>Analytics.</strong> Dashboards interactivos para visualizar métricas de la base vectorial y el engagement con la IA en tiempo real.",
+      "<strong>Human in the loop.</strong> Un editor por bloques donde los equipos de propuestas revisan, reescriben y aprueban los borradores de la IA sección por sección: la responsabilidad queda en la persona.",
     "exp2.b4":
-      "<strong>UX/UI.</strong> Un “Block Editor” complejo para colaboración human-in-the-loop sobre documentos generados por IA.",
+      "<strong>Observabilidad de la IA.</strong> Dashboards en tiempo real de la base vectorial y del uso de la IA, que convierten el uso del modelo en números accionables para el negocio.",
     "exp2.board": "RFQ Responder",
 
     "exp3.kicker": "Experiencia · 03 / 03",
     "exp3.role": "Software <em>Engineer</em>",
-    "exp3.team": "Oficina Virtual",
+    "exp3.team": "Plataforma de datos · IA",
     "exp3.period": "2021 — Presente",
     "exp3.place": "Tandil, Argentina",
     "exp3.b1":
-      "<strong>Arquitectura.</strong> Desarrollé la plataforma “Oficina Virtual” con Next.js, con flujos de autenticación seguros y estructuras de datos multi-tenant.",
+      "<strong>Analítica en lenguaje natural.</strong> Desarrollé cubos-mcp, un servidor MCP (9 tools, 20 tests) para que Claude y otros agentes consulten, expliquen, grafiquen y exporten cubos OLAP en lenguaje natural, con un modo que valida el SQL generado con EXPLAIN antes de ejecutarlo.",
     "exp3.b2":
-      "<strong>Procesamiento de datos.</strong> Algoritmos de parsing del lado del cliente para renderizar datasets masivos en grillas interactivas (AG Grid), mejorando un 40% los tiempos de carga.",
+      "<strong>Motor de cubos.</strong> Ingeniero principal del motor de cubos OLAP: 86% de sus commits desde 2025 y ~60k líneas, con traducción de MDX a SQL, medidas calculadas, esquemas multi-tenant y el ciclo de vida de las vistas materializadas.",
     "exp3.b3":
-      "<strong>Optimización de bases de datos.</strong> Vistas materializadas en bases relacionales empresariales para reducir la carga de los procesos analíticos.",
-    "exp3.board": "Carga de datos",
-    "exp3.stat": "tiempo de carga",
+      "<strong>Plataforma de clientes.</strong> Desarrollé Oficina Virtual (Next.js, next-auth) con acceso multi-tenant y SSO hacia Apache Superset propio con roles por tablero; optimicé consultas analíticas <strong>hasta 96% más rápidas</strong> y el parsing de AG Grid un 82%.",
+    "exp3.b4":
+      "<strong>Entrega.</strong> <strong>Más de 1.200 commits</strong> en cinco repos de producción desde 2025, incluida una app de pedidos para tablets que funciona offline, con 35 tests.",
+    "exp3.board": "Consultas analíticas",
+    "exp3.stat": "tiempo de consulta",
 
     // Paneles de marca
     "board.palette": "Paleta",
@@ -116,38 +126,38 @@ const translations = {
     "proj.kicker": "Capítulo 02",
     "proj.title": "Proyec<em>tos</em>",
     "proj.lead":
-      "Seis productos, cada uno con su propia identidad. Agentes, RAG, MLOps y DevOps llevados a producción, y tres apps en camino.",
+      "Primero, sistemas agénticos. Cada uno está hecho como un proyecto para un cliente: una línea base medida, un sistema que funciona y la evidencia de que se sostiene.",
     "proj.note": "cada uno es un mundo →",
     "proj.code": "Código",
     "proj.demo": "Demo",
     "proj.post": "Post",
     "proj.info": "+ Info",
 
-    "proj1.kicker": "Proyecto · 01 / 06",
-    "proj1.tag": "Plataforma multi-agente",
+    "proj1.kicker": "Proyecto · 02 / 06",
+    "proj1.tag": "IA empresarial · BI generativa",
     "proj1.title": "Fluent <em>AI</em>",
     "proj1.desc":
-      "Plataforma de BI generativa que transforma datos crudos en insights accionables.",
+      "La pregunta de negocio, con una respuesta gobernada. Fluent permite que ejecutivos no técnicos consulten los datos de la empresa en lenguaje natural (SQL, documentos y gráficos) sin tocar una base de datos ni ver datos que no les corresponden.",
     "proj1.b1":
-      "<strong>IA agéntica.</strong> Sistema multi-agente con estado en LangGraph y Gemini, con tool-calling autónomo (SQL dinámico, búsqueda vectorial, gráficos).",
+      "<strong>Orquestación multiagente.</strong> Un orquestador con estado en LangGraph, con checkpoints en Postgres, planifica, escribe SQL, busca en documentos, arma gráficos y se recupera cuando falla una herramienta.",
     "proj1.b2":
-      "<strong>Seguridad.</strong> Aislamiento total con Row-Level Security de PostgreSQL para evitar fugas entre tenants.",
+      "<strong>Aislamiento por diseño.</strong> Un esquema de PostgreSQL por tenant: aunque el modelo alucine una consulta, solo ve las tablas de ese tenant; el SQL destructivo y los patrones de prompt injection se bloquean antes de llegar al modelo.",
     "proj1.b3":
-      "<strong>Streaming.</strong> Chat en tiempo real con Server-Sent Events desde FastAPI.",
+      "<strong>Tiempo real.</strong> Las respuestas llegan en streaming por Server-Sent Events de FastAPI a Next.js, y cualquier gráfico se puede fijar en un dashboard.",
 
-    "proj2.kicker": "Proyecto · 02 / 06",
-    "proj2.tag": "SaaS híbrido · predictivo + generativo",
+    "proj2.kicker": "Proyecto · 03 / 06",
+    "proj2.tag": "Predictivo + generativo · Pipeline comercial",
     "proj2.title": "Auto<em>Bid</em> AI",
     "proj2.desc":
-      "SaaS B2B que predice la probabilidad de ganar una licitación y automatiza la redacción de la propuesta.",
+      "Acelera el pipeline comercial: AutoBid predice la probabilidad de ganar cada licitación, explica por qué y redacta la propuesta con la base de conocimiento de la empresa, para que ventas dedique su tiempo a las licitaciones que puede ganar.",
     "proj2.b1":
-      "<strong>Machine Learning.</strong> Random Forest (Scikit-Learn) con valores SHAP para predicciones explicables.",
+      "<strong>Scoring predictivo.</strong> Un modelo Random Forest de probabilidad de éxito con explicaciones SHAP por licitación, defendibles en una revisión del pipeline.",
     "proj2.b2":
-      "<strong>RAG.</strong> Búsqueda semántica con Pinecone para generar propuestas contextualizadas.",
+      "<strong>Redacción con fuentes.</strong> RAG sobre Pinecone con un namespace por tenant; Presidio anonimiza los datos sensibles antes de que lleguen a un LLM.",
     "proj2.b3":
-      "<strong>MLOps.</strong> Re-entrenamiento automático del modelo con Apache Airflow.",
+      "<strong>Se mejora solo.</strong> Airflow reentrena el modelo a medida que entran licitaciones ganadas y perdidas, para que las predicciones sigan al mercado.",
 
-    "proj3.kicker": "Proyecto · 03 / 06",
+    "proj3.kicker": "Proyecto · 04 / 06",
     "proj3.tag": "RAG · Live Resume",
     "proj3.title": "Asistente <em>Virtual</em>",
     "proj3.desc":
@@ -155,27 +165,33 @@ const translations = {
     "proj3.b1":
       "<strong>Live Resume.</strong> Un pipeline en GitHub Actions extrae mi bio desde Google Docs y re-indexa la base vectorial automáticamente.",
     "proj3.b2":
-      "<strong>Backend.</strong> FastAPI + LangChain, con respuestas de Gemini transmitidas por streaming.",
+      "<strong>Backend.</strong> FastAPI + LangChain, con respuestas de Gemini por streaming en una sola llamada: <strong>75% menos tiempo de respuesta</strong> con 0,1 vCPU.",
     "proj3.bubble": "¿En qué empresas trabajó Matías?",
 
-    "proj4.kicker": "Proyecto · 04 / 06",
+    "proj4.kicker": "Proyecto · 05 / 06",
     "proj4.tag": "MLOps end-to-end",
     "proj4.title": "Predictor de <em>Ausencias</em>",
     "proj4.desc":
       "Proyecto Full Stack que predice horas de ausentismo de empleados y gestiona el ciclo de vida completo del dato: ingesta, análisis, re-entrenamiento automático y despliegue.",
     "proj4.note": "fuera de la oficina... ¿cuántas horas?",
 
-    "proj5.kicker": "Proyecto · 05 / 06",
+    "proj5.kicker": "Proyecto · 06 / 06",
     "proj5.tag": "Data Science · No supervisado",
     "proj5.title": "K-Means <em>Clustering</em>",
     "proj5.desc":
       "App web que agrupa datos con K-Means: subís un CSV, elegís variables y ves los clusters en gráficos interactivos. Detecta el número óptimo de clusters (método del codo) y Gemini les asigna nombres y descripciones accionables.",
 
-    "proj6.kicker": "Proyecto · 06 / 06",
-    "proj6.tag": "AI Engineering · Agentes",
+    "proj6.kicker": "Proyecto · 01 / 06",
+    "proj6.tag": "Proyecto estrella · Confiabilidad de agentes",
     "proj6.title": "Harness <em>Engineering</em>",
     "proj6.desc":
-      "Ocho experimentos medidos con Claude Code: la misma tarea y el mismo modelo, cambiando solo el arnés (instrucciones, herramientas, entorno, estado y verificación). 48 sesiones con transcript, suites end-to-end ocultas contra la app Electron real y una demo interactiva que dibuja cada sesión como un hilo.",
+      "Mismo modelo, misma tarea; solo cambia el harness. Ocho experimentos controlados y 48 sesiones de Claude Code que miden qué hace confiables a los agentes de código, para que los equipos dejen de pagar por agentes que dicen “listo” cuando no lo está.",
+    "proj6.b1":
+      "<strong>Detecta el falso “listo”.</strong> Suites end-to-end ocultas contra la app Electron real detectaron agentes que marcaban 4/4 funcionalidades como hechas con la UI desconectada, algo que ni los tests unitarios ni los reportes de los agentes vieron.",
+    "proj6.b2":
+      "<strong>Verificación más barata.</strong> La verificación en paralelo con git worktrees fue 34% más rápida, y el mismo harness con Claude Haiku mantuvo 12/12 en la suite oculta con alrededor de un octavo del costo.",
+    "proj6.b3":
+      "<strong>Human in the loop por diseño.</strong> Un grafo de agentes ejecutable con rollback por capas y aprobación humana; un evaluador independiente subió la calidad juzgada de 3,9 a 4,5. Estudio completo: US$53,86, con todas las transcripciones guardadas.",
 
     // Próximamente
     "soon.kicker": "Próximamente",
@@ -228,31 +244,34 @@ const translations = {
     "bg1.kind2": "Título de pregrado",
     "bg2.kicker": "Formación · 02 / 10",
     "bg2.title": "Claude, <em>de punta a punta</em>",
+    "bg2.g0": "Forward Deployed Engineer",
     "bg2.g1": "Construir con Claude",
     "bg2.g2": "MCP y agentes",
     "bg2.g3": "Producto y adopción",
-    "bg2.board": "17 cursos · Anthropic Academy",
-    "bg3.kicker": "Formación · 03 / 10",
+    "bg2.board": "Path FDE · 17 cursos · Anthropic Academy",
+    "bg3.kicker": "Formación · 04 / 10",
     "bg3.title": "IA generativa <em>y agentes</em>",
     "bg3.g1": "Certificados",
     "bg3.g2": "Cursos del certificado profesional · verificables",
     "bg3.board": "9 credenciales · Google",
-    "bg4.kicker": "Formación · 04 / 10",
+    "bg4.kicker": "Formación · 05 / 10",
     "bg4.title": "IA <em>agéntica</em>",
     "bg4.desc":
       "Certificación por examen de Oracle: agentes desde cero, LangChain, OpenAI Agents SDK, servidores MCP y agentes en producción con OCI Enterprise AI Agents y Oracle AI Database.",
     "bg4.kind": "Certificación verificada",
     "bg4.valid": "Válida hasta 11/2028",
-    "bg5.kicker": "Formación · 05 / 10",
+    "bg5.kicker": "Formación · 06 / 10",
     "bg5.title": "Agentes, <em>desde la base</em>",
     "bg5.desc":
       "Unidad 1 del Agents Course de Hugging Face: qué es un agente, LLMs y chat templates, herramientas, el ciclo Thought–Action–Observation (ReAct) y un primer agente con smolagents.",
-    "bg6.kicker": "Formación · 06 / 10",
+    "bg6.kicker": "Formación · 07 / 10",
     "bg6.title": "GenAI en el <em>SDLC</em>",
     "bg6.desc":
       "Seminario sobre IA generativa aplicada al ciclo de vida del software: agentes, MCP, Copilot y Cursor.",
-    "bg7.kicker": "Formación · 07 / 10",
-    "bg7.title": "IA, datos <em>y web</em>",
+    "bg7.kicker": "Formación · 03 / 10",
+    "bg7.title": "Forward Deployed <em>e IA</em>",
+    "bg7.desc":
+      "Programa AI FDE de Ed Donner (21,5 h): harness engineering, estado durable y human in the loop con LangGraph, evals con Langfuse, gateways MCP y agentes en producción sobre AWS Bedrock AgentCore.",
     "bg8.kicker": "Formación · 08 / 10",
     "bg8.title": "Inglés <em>C1</em>",
     "bg8.desc": "Certificación de inglés de nivel avanzado (C1), alineada al Marco Común Europeo de Referencia.",
@@ -267,6 +286,7 @@ const translations = {
     "edu2.degree": "Analista Programador Universitario",
     "edu.institution": "UNICEN — Universidad Nacional del Centro de la Provincia de Buenos Aires",
     "cert.sdlc": "Generative AI for SDLC (Agents, MCP, Copilot, Cursor)",
+    "cert.fde": "AI FDE: Forward Deployed Engineer & Agentic AI Architect",
     "cert.aieng": "Ingeniero de IA",
     "cert.ds": "Científico de Datos",
     "cert.de": "Ingeniero de Datos",
@@ -279,8 +299,8 @@ const translations = {
     "contact.meta": "Contacto",
     "contact.title": "Gra<em>cias</em>",
     "contact.lead":
-      "¿Querés trabajar juntos o tenés alguna pregunta? Escribime, respondo rápido.",
-    "contact.note": "construyamos IA útil (y gobernada)",
+      "¿Tenés una iniciativa de IA que necesita llegar a producción? Contame. Respondo en el día.",
+    "contact.note": "hagamos IA que sobreviva a producción",
     "footer.rights": "Todos los derechos reservados.",
 
     // Chat
@@ -293,9 +313,9 @@ const translations = {
   },
   en: {
     // Meta
-    "meta.title": "Matías Rodríguez | AI Solutions Engineer",
+    "meta.title": "Matías Rodríguez | Senior AI Solutions Engineer · Forward Deployed",
     "meta.description":
-      "Portfolio of Matías Rodríguez Cárdenas, AI Solutions Engineer and Full Stack AI Engineer specializing in autonomous agents, MCP integrations and GenAI applications.",
+      "Matías Rodríguez Cárdenas, Senior AI Solutions Engineer working forward-deployed: agentic systems, MCP integrations, Claude Enterprise and evals that take enterprise AI from first use case to governed production.",
 
     // Navigation
     "nav.about": "About",
@@ -314,8 +334,8 @@ const translations = {
     // Cover
     "cover.owner": "Matías Rodríguez Cárdenas",
     "cover.year": "Portfolio 2026",
-    "cover.role1": "AI Solutions Engineer",
-    "cover.role2": "Full Stack AI Engineer",
+    "cover.role1": "Senior AI Solutions Engineer",
+    "cover.role2": "Forward Deployed · Agentic AI",
     "cover.note": "scroll down — every chapter has its own identity",
     "cover.caption": "Matías R.",
     "cover.place": "Buenos Aires, Argentina · Remote",
@@ -323,12 +343,18 @@ const translations = {
     // About
     "about.meta": "Greetings",
     "about.hello": "hi, I'm",
+    "about.lead":
+      "I take enterprise AI from <em>first use case</em> to <em>governed production</em>.",
     "about.p1":
-      "Systems Engineer and AI Engineer specializing in autonomous agents, MCP-based enterprise integrations and end-to-end GenAI applications.",
+      "Senior AI Solutions Engineer working forward-deployed: I sit with the business, find the workflow worth automating, and ship the agent, the integrations and the guardrails that let it run on real enterprise data.",
     "about.p2":
-      "Currently leading AI adoption and agent development at Northbridge University, where I co-own the institutional Claude Enterprise deployment and its MCP connector layer.",
+      "At Northbridge University I co-own a 30-campus Claude Enterprise rollout: SSO through Microsoft Entra ID, an MCP connector layer over Microsoft 365, SharePoint and SurveyMonkey, and a Change Advisory Board gate that every AI release has to pass.",
     "about.p3":
-      "I combine strong Full Stack skills (Next.js, FastAPI) with advanced AI architectures (LangGraph, RAG, Tool Calling, MCP) and a governance-first approach: permission scoping, change-controlled releases and behavioral evaluation.",
+      "Five years of production engineering (Python, TypeScript, Next.js, FastAPI) means I don't hand over a demo. I hand over a system with evals, access control and a rollback plan.",
+    "about.proof1": "<strong>86%</strong> less staff effort on accreditation",
+    "about.proof2": "<strong>30</strong> campuses on Claude Enterprise",
+    "about.proof3": "<strong>+400%</strong> AI tutor course coverage",
+    "about.proof4": "<strong>96%</strong> faster analytics queries",
     "about.location.label": "Location",
     "about.location": "Buenos Aires, Argentina",
     "about.availability.label": "Availability",
@@ -341,15 +367,15 @@ const translations = {
     "about.cv.en": "English",
     "about.cv.href": "assets/CV-EN_AI_Engineer_FullStack_Matias_Rodriguez.pdf",
     "about.tape1": "Systems Engineer",
-    "about.tape2": "AI Engineer",
-    "about.note": "agents, MCP & governed GenAI",
+    "about.tape2": "Forward Deployed",
+    "about.note": "agentic systems, governed",
 
     // Experience
     "exp.meta": "Experience",
     "exp.kicker": "Chapter 01",
     "exp.title": "Experi<em>ence</em>",
     "exp.lead":
-      "Three teams, three identities. Move sideways through each one — the whole portfolio takes on its brand as you go.",
+      "Three companies, one pattern: get close to the business and ship AI that survives production. Move sideways through each one.",
     "exp.note": "drag →",
 
     "exp1.kicker": "Experience · 01 / 03",
@@ -358,13 +384,15 @@ const translations = {
     "exp1.period": "2026 — Present",
     "exp1.place": "Remote",
     "exp1.b1":
-      "<strong>MCP & agent platform.</strong> Co-own the institutional Claude Enterprise deployment. Built custom MCP servers (SharePoint / Microsoft Graph, SurveyMonkey) and an n8n workflow exposed as an MCP connector, plus reusable Skills consumed across departments.",
+      "<strong>Enterprise AI platform.</strong> Co-own the Claude Enterprise rollout across 30 campuses: SSO/SAML through Microsoft Entra ID, org-wide connector and tool-permission policies, and 15 custom Skills. I lead 2 of the 12 strategic initiatives tracked by the executive team.",
     "exp1.b2":
-      "<strong>Governance & guardrails.</strong> SSO/SAML with Microsoft Entra ID, org-level tool-permission policies and scoped-access patterns that prevent cross-unit data exposure.",
+      "<strong>MCP integration layer.</strong> Built a SurveyMonkey MCP server and wired Microsoft 365 / SharePoint and n8n in as governed connectors, so agents work on live institutional data, starting with course-assessment dashboards drawn from 1,296 survey responses.",
     "exp1.b3":
-      "<strong>Evaluation & release lifecycle.</strong> Own release approval for the AI Tutor Chatbot through the Change Advisory Board: impact assessment, pre-deployment behavioral testing and waved rollouts across Canvas.",
+      "<strong>Agents at institutional scale.</strong> Architected the Teach-Out accreditation agents over 30 campuses, 698 programs and 27,000+ student records, with a human approval gate at every stage. Leadership projects <strong>86% less staff effort and ~85% faster delivery</strong> than the manual process.",
     "exp1.b4":
-      "<strong>Production agents.</strong> Shipped four agents in Copilot Studio / Power Automate with a productivity-impact report; leading the migration to Claude Agent SDK + Graph API.",
+      "<strong>Evals & release governance.</strong> Governed the Bay6 AI Tutor's expansion, <strong>growing course coverage 400%+</strong> through CAB-gated releases to <strong>34% student adoption</strong>, and test vendor AI with 120+ structured cases. My audit of 211 transfers from a voice-AI pilot exposed a <strong>57% vs 93%</strong> completion gap (p&lt;0.001).",
+    "exp1.b5":
+      "<strong>Production agents.</strong> Shipped four agents on Copilot Studio / Power Automate that the Executive Committee estimates free up <strong>~2 FTEs of staff capacity</strong>, and lead their migration to the Claude Agent SDK + Microsoft Graph.",
     "exp1.board": "MCP connector layer",
 
     "exp2.kicker": "Experience · 02 / 03",
@@ -373,28 +401,30 @@ const translations = {
     "exp2.period": "2025",
     "exp2.place": "Remote",
     "exp2.b1":
-      "<strong>GenAI integration.</strong> Built the frontend and AI integration for a GovTech SaaS platform that generates automated RFP responses.",
+      "<strong>Generative core.</strong> Engineered the AI integration and the Next.js / React frontend of a GovTech SaaS that drafts responses to government RFPs, the product's core workflow.",
     "exp2.b2":
-      "<strong>Orchestration.</strong> Content generation pipelines with Vercel AI SDK, OpenAI GPT-4 and Zod for strict output schema validation.",
+      "<strong>Schema-safe generation.</strong> Architected content pipelines on the Vercel AI SDK and GPT-4 with Zod-enforced structured outputs, so every generated section is validated before a person reads it.",
     "exp2.b3":
-      "<strong>Analytics.</strong> Interactive dashboards visualizing vector database metrics and AI engagement in real time.",
+      "<strong>Human in the loop.</strong> Shipped a block-based editor where proposal teams review, rewrite and approve AI drafts section by section, keeping accountability with the human.",
     "exp2.b4":
-      "<strong>UX/UI.</strong> A complex “Block Editor” enabling human-in-the-loop collaboration on AI-generated documents.",
+      "<strong>AI observability.</strong> Real-time dashboards for vector-store health and AI engagement, turning model usage into numbers the business can act on.",
     "exp2.board": "RFQ Responder",
 
     "exp3.kicker": "Experience · 03 / 03",
     "exp3.role": "Software <em>Engineer</em>",
-    "exp3.team": "Oficina Virtual",
+    "exp3.team": "Data platform · AI",
     "exp3.period": "2021 — Present",
     "exp3.place": "Tandil, Argentina",
     "exp3.b1":
-      "<strong>Architecture.</strong> Built the “Oficina Virtual” platform with Next.js, implementing secure authentication flows and multi-tenant data structures.",
+      "<strong>Natural-language analytics.</strong> Built cubos-mcp, an MCP server (9 tools, 20 tests) that lets Claude and other agents query, explain, chart and export OLAP cubes in plain language, with an EXPLAIN-only mode that checks generated SQL before it runs.",
     "exp3.b2":
-      "<strong>Data processing.</strong> Client-side parsing algorithms that render massive datasets into interactive grids (AG Grid), improving load times by 40%.",
+      "<strong>Cube engine.</strong> Lead engineer on the OLAP cube engine: 86% of its commits since 2025 and ~60k lines, covering MDX-to-SQL translation, calculated measures, multi-tenant schemas and the materialized-view lifecycle.",
     "exp3.b3":
-      "<strong>Database optimization.</strong> Materialized Views on enterprise relational databases, reducing the load on downstream analytical processes.",
-    "exp3.board": "Data load",
-    "exp3.stat": "load time",
+      "<strong>Client platform.</strong> Built Oficina Virtual (Next.js, next-auth) with multi-tenant access and SSO into self-hosted Apache Superset with per-dashboard roles; made analytics queries <strong>up to 96% faster</strong> and AG Grid parsing 82% faster.",
+    "exp3.b4":
+      "<strong>Delivery.</strong> <strong>1,200+ commits</strong> across five production repos since 2025, including an offline-capable tablet ordering app with 35 tests.",
+    "exp3.board": "Analytics queries",
+    "exp3.stat": "query time",
 
     // Brand boards
     "board.palette": "Palette",
@@ -406,38 +436,38 @@ const translations = {
     "proj.kicker": "Chapter 02",
     "proj.title": "Proj<em>ects</em>",
     "proj.lead":
-      "Six products, each with its own identity. Agents, RAG, MLOps and DevOps taken all the way to production, with three apps on the way.",
+      "Agentic systems first. Each one is built like a client engagement: a measured baseline, a working system and the evidence that it holds up.",
     "proj.note": "each one is its own world →",
     "proj.code": "Code",
     "proj.demo": "Demo",
     "proj.post": "Post",
     "proj.info": "+ Info",
 
-    "proj1.kicker": "Project · 01 / 06",
-    "proj1.tag": "Multi-agent platform",
+    "proj1.kicker": "Project · 02 / 06",
+    "proj1.tag": "Enterprise AI · Generative BI",
     "proj1.title": "Fluent <em>AI</em>",
     "proj1.desc":
-      "A generative BI platform that turns raw data into actionable insights.",
+      "Ask the business question, get a governed answer. Fluent lets non-technical executives query company data in plain language (SQL, documents and charts) without touching a database or seeing data that isn't theirs.",
     "proj1.b1":
-      "<strong>Agentic AI.</strong> Stateful multi-agent system with LangGraph and Gemini, with autonomous tool calling (dynamic SQL, vector search, charts).",
+      "<strong>Multi-agent orchestration.</strong> A stateful LangGraph orchestrator with Postgres checkpoints plans the work, writes SQL, searches documents, builds charts and recovers from failed tool calls.",
     "proj1.b2":
-      "<strong>Security.</strong> Absolute data isolation through PostgreSQL Row-Level Security to prevent cross-tenant leaks.",
+      "<strong>Isolation by design.</strong> One PostgreSQL schema per tenant, so even a hallucinated query only sees that tenant's tables; destructive SQL and prompt-injection patterns are blocked before the model runs.",
     "proj1.b3":
-      "<strong>Streaming.</strong> Real-time chat pipeline over Server-Sent Events in FastAPI.",
+      "<strong>Real time.</strong> Answers stream over Server-Sent Events from FastAPI to Next.js, and any chart can be pinned to a live dashboard.",
 
-    "proj2.kicker": "Project · 02 / 06",
-    "proj2.tag": "Hybrid SaaS · predictive + generative",
+    "proj2.kicker": "Project · 03 / 06",
+    "proj2.tag": "Predictive + generative · Sales pipeline",
     "proj2.title": "Auto<em>Bid</em> AI",
     "proj2.desc":
-      "A B2B SaaS that predicts bid success probability and automates proposal writing.",
+      "Speeds up the commercial pipeline: AutoBid predicts each tender's odds of winning, explains why, and drafts the proposal from the company's own knowledge base, so sales teams spend their time on bids they can win.",
     "proj2.b1":
-      "<strong>Machine Learning.</strong> Random Forest (Scikit-Learn) with SHAP values for explainable predictions.",
+      "<strong>Predictive scoring.</strong> A Random Forest win-probability model with SHAP explanations per bid that a sales lead can defend in a pipeline review.",
     "proj2.b2":
-      "<strong>RAG.</strong> Semantic search with Pinecone to generate highly contextual proposals.",
+      "<strong>Grounded drafting.</strong> RAG over Pinecone with one namespace per tenant; Presidio anonymizes sensitive data before anything reaches an LLM.",
     "proj2.b3":
-      "<strong>MLOps.</strong> Automated model retraining pipelines with Apache Airflow.",
+      "<strong>Self-improving.</strong> Airflow retrains the model as won and lost bids come in, so predictions follow the market instead of going stale.",
 
-    "proj3.kicker": "Project · 03 / 06",
+    "proj3.kicker": "Project · 04 / 06",
     "proj3.tag": "RAG · Live Resume",
     "proj3.title": "Virtual <em>Assistant</em>",
     "proj3.desc":
@@ -445,27 +475,33 @@ const translations = {
     "proj3.b1":
       "<strong>Live Resume.</strong> A GitHub Actions pipeline pulls my bio from Google Docs and re-indexes the vector store automatically.",
     "proj3.b2":
-      "<strong>Backend.</strong> FastAPI + LangChain, streaming answers from Gemini.",
+      "<strong>Backend.</strong> FastAPI + LangChain, streaming Gemini answers from a single call: <strong>75% lower response time</strong> on 0.1 vCPU.",
     "proj3.bubble": "Which companies has Matías worked at?",
 
-    "proj4.kicker": "Project · 04 / 06",
+    "proj4.kicker": "Project · 05 / 06",
     "proj4.tag": "End-to-end MLOps",
     "proj4.title": "Absence <em>Predictor</em>",
     "proj4.desc":
       "A Full Stack project that predicts employee absenteeism hours and manages the full data lifecycle: ingestion, analysis, automatic retraining and deployment.",
     "proj4.note": "out of office... for how many hours?",
 
-    "proj5.kicker": "Project · 05 / 06",
+    "proj5.kicker": "Project · 06 / 06",
     "proj5.tag": "Data Science · Unsupervised",
     "proj5.title": "K-Means <em>Clustering</em>",
     "proj5.desc":
       "A web app that clusters data with K-Means: upload a CSV, pick variables and explore clusters on interactive charts. It finds the optimal number of clusters (elbow method) and Gemini gives each segment an actionable name and description.",
 
-    "proj6.kicker": "Project · 06 / 06",
-    "proj6.tag": "AI Engineering · Agents",
+    "proj6.kicker": "Project · 01 / 06",
+    "proj6.tag": "Flagship · Agent reliability",
     "proj6.title": "Harness <em>Engineering</em>",
     "proj6.desc":
-      "Eight measured experiments with Claude Code: the same task and the same model, changing only the harness (instructions, tools, environment, state and verification). 48 sessions with saved transcripts, hidden end-to-end suites against the real Electron app, and an interactive demo that draws each session as a thread.",
+      "Same model, same task; only the harness changes. Eight controlled experiments and 48 Claude Code sessions that measure what actually makes coding agents reliable, so teams stop paying for agents that say “done” when they aren't.",
+    "proj6.b1":
+      "<strong>Catches false “done”.</strong> Hidden end-to-end suites against the real Electron app caught agents marking 4/4 features complete with the UI disconnected, a failure that both unit tests and the agents' own reports missed.",
+    "proj6.b2":
+      "<strong>Cheaper verification.</strong> Parallel verification in git worktrees ran 34% faster, and the same harness on Claude Haiku held 12/12 on the hidden suite at about an eighth of the cost.",
+    "proj6.b3":
+      "<strong>Human in the loop by design.</strong> An executable agent graph with layered rollback and a human approval gate; an independent evaluator lifted judged quality from 3.9 to 4.5. Whole study: US$53.86, every transcript kept.",
 
     // Coming soon
     "soon.kicker": "Coming soon",
@@ -518,31 +554,34 @@ const translations = {
     "bg1.kind2": "Associate degree",
     "bg2.kicker": "Background · 02 / 10",
     "bg2.title": "Claude, <em>end to end</em>",
+    "bg2.g0": "Forward Deployed Engineer",
     "bg2.g1": "Building with Claude",
     "bg2.g2": "MCP & agents",
     "bg2.g3": "Product & adoption",
-    "bg2.board": "17 courses · Anthropic Academy",
-    "bg3.kicker": "Background · 03 / 10",
+    "bg2.board": "FDE path · 17 courses · Anthropic Academy",
+    "bg3.kicker": "Background · 04 / 10",
     "bg3.title": "Generative AI <em>&amp; agents</em>",
     "bg3.g1": "Certificates",
     "bg3.g2": "Professional certificate courses · verifiable",
     "bg3.board": "9 credentials · Google",
-    "bg4.kicker": "Background · 04 / 10",
+    "bg4.kicker": "Background · 05 / 10",
     "bg4.title": "Agentic <em>AI</em>",
     "bg4.desc":
       "Oracle certification earned by exam: agents from scratch, LangChain, the OpenAI Agents SDK, MCP servers, and agents in production with OCI Enterprise AI Agents and Oracle AI Database.",
     "bg4.kind": "Verified certification",
     "bg4.valid": "Valid until 11/2028",
-    "bg5.kicker": "Background · 05 / 10",
+    "bg5.kicker": "Background · 06 / 10",
     "bg5.title": "Agents, <em>from the ground up</em>",
     "bg5.desc":
       "Unit 1 of the Hugging Face Agents Course: what an agent is, LLMs and chat templates, tools, the Thought–Action–Observation cycle (ReAct), and a first agent built with smolagents.",
-    "bg6.kicker": "Background · 06 / 10",
+    "bg6.kicker": "Background · 07 / 10",
     "bg6.title": "GenAI across the <em>SDLC</em>",
     "bg6.desc":
       "Seminar on generative AI applied to the software lifecycle: agents, MCP, Copilot and Cursor.",
-    "bg7.kicker": "Background · 07 / 10",
-    "bg7.title": "AI, data <em>&amp; web</em>",
+    "bg7.kicker": "Background · 03 / 10",
+    "bg7.title": "Forward Deployed <em>&amp; AI</em>",
+    "bg7.desc":
+      "Ed Donner's AI FDE program (21.5 h): harness engineering, durable state and human in the loop with LangGraph, evals with Langfuse, MCP gateways and agents in production on AWS Bedrock AgentCore.",
     "bg8.kicker": "Background · 08 / 10",
     "bg8.title": "English <em>C1</em>",
     "bg8.desc": "Advanced-level (C1) English certification, aligned with the Common European Framework of Reference.",
@@ -557,6 +596,7 @@ const translations = {
     "edu2.degree": "University Programming Analyst",
     "edu.institution": "UNICEN — National University of the Center of the Province of Buenos Aires",
     "cert.sdlc": "Generative AI for SDLC (Agents, MCP, Copilot, Cursor)",
+    "cert.fde": "AI FDE: Forward Deployed Engineer & Agentic AI Architect",
     "cert.aieng": "AI Engineer",
     "cert.ds": "Data Scientist",
     "cert.de": "Data Engineer",
@@ -569,8 +609,8 @@ const translations = {
     "contact.meta": "Contact",
     "contact.title": "Thank <em>you</em>",
     "contact.lead":
-      "Interested in working together or have a question? Drop me a line — I reply fast.",
-    "contact.note": "let's build useful (and governed) AI",
+      "Have an AI initiative that needs to reach production? Tell me about it. I reply within a day.",
+    "contact.note": "let's ship AI that survives production",
     "footer.rights": "All rights reserved.",
 
     // Chat
