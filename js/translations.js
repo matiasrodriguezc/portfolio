@@ -74,13 +74,13 @@ const translations = {
     "exp1.period": "2026 — Presente",
     "exp1.place": "Remoto",
     "exp1.b1":
-      "<strong>Plataforma de IA empresarial.</strong> Co-administro el despliegue de Claude Enterprise en 30 sedes: SSO/SAML con Microsoft Entra ID, políticas de conectores y permisos de herramientas, y 15 Skills propias. Lidero 2 de las 12 iniciativas estratégicas que sigue la dirección ejecutiva.",
+      "<strong>Plataforma de IA empresarial.</strong> Co-administro el despliegue de Claude Enterprise en 30 sedes: SSO/SAML con Microsoft Entra ID, políticas de conectores y permisos de herramientas, y 15 Skills propias (las 8 de diseño de cursos pasaron 7 de 7 pruebas de comportamiento). Lidero 2 de las 12 iniciativas estratégicas que sigue la dirección ejecutiva.",
     "exp1.b2":
       "<strong>Capa de integración MCP.</strong> Desarrollé un servidor MCP para SurveyMonkey e integré Microsoft 365 / SharePoint y n8n como conectores gobernados, para que los agentes trabajen con datos institucionales vivos, empezando por dashboards de evaluación de cursos armados a partir de 1.296 respuestas de encuestas.",
     "exp1.b3":
       "<strong>Agentes a escala institucional.</strong> Diseñé los agentes de acreditación Teach-Out sobre 30 sedes, 698 programas y más de 27.000 registros de estudiantes, con aprobación humana en cada etapa. La dirección proyecta <strong>86% menos esfuerzo del personal y una entrega ~85% más rápida</strong> que el proceso manual.",
     "exp1.b4":
-      "<strong>Evals y gobernanza de releases.</strong> Goberné la expansión del Bay6 AI Tutor, <strong>con +400% de cobertura de cursos</strong> en releases aprobados por el CAB y <strong>34% de adopción estudiantil</strong>, y pruebo IA de proveedores con más de 120 casos. Mi auditoría de 211 transferencias de un piloto de voz mostró una brecha de completitud de <strong>57% contra 93%</strong> (p&lt;0,001).",
+      "<strong>Evals y gobernanza de releases.</strong> Goberné la expansión del Bay6 AI Tutor, <strong>con +400% de cobertura de cursos</strong> en releases aprobados por el CAB y <strong>34% de adopción estudiantil</strong>, y pruebo IA de proveedores con más de 120 casos. Mi auditoría de 211 transferencias de un piloto de voz mostró una brecha de completitud de <strong>57% contra 93%</strong> (p&lt;0,001) y que el registro del proveedor subcontaba las derivaciones a admisiones (35,5% registrado contra <strong>52%</strong> real); tras el arreglo, el éxito de las transferencias subió <strong>~15 puntos</strong>.",
     "exp1.b5":
       "<strong>Agentes en producción.</strong> Puse en producción cuatro agentes en Copilot Studio / Power Automate que, según el comité ejecutivo, liberan <strong>la capacidad de ~2 personas a tiempo completo</strong>, y lidero su migración a Claude Agent SDK + Microsoft Graph.",
     "exp1.board": "Capa de conectores MCP",
@@ -108,7 +108,7 @@ const translations = {
     "exp3.b1":
       "<strong>Analítica en lenguaje natural.</strong> Desarrollé cubos-mcp, un servidor MCP (9 tools, 20 tests) para que Claude y otros agentes consulten, expliquen, grafiquen y exporten cubos OLAP en lenguaje natural, con un modo que valida el SQL generado con EXPLAIN antes de ejecutarlo.",
     "exp3.b2":
-      "<strong>Motor de cubos.</strong> Ingeniero principal del motor de cubos OLAP: 86% de sus commits desde 2025 y ~60k líneas, con traducción de MDX a SQL, medidas calculadas, esquemas multi-tenant y el ciclo de vida de las vistas materializadas.",
+      "<strong>Motor de cubos.</strong> Ingeniero principal del motor de cubos OLAP: 86% de sus commits desde 2025 y ~60k líneas, con traducción de MDX a SQL, medidas calculadas, esquemas multi-tenant y el ciclo de vida de las vistas materializadas. En el servidor desplegado, una consulta que no terminaba nunca <strong>ahora responde en 4,9 s</strong>.",
     "exp3.b3":
       "<strong>Plataforma de clientes.</strong> Desarrollé Oficina Virtual (Next.js, next-auth) con acceso multi-tenant y SSO hacia Apache Superset propio con roles por tablero; optimicé consultas analíticas <strong>hasta 96% más rápidas</strong> y el parsing de AG Grid un 82%.",
     "exp3.b4":
@@ -384,13 +384,13 @@ const translations = {
     "exp1.period": "2026 — Present",
     "exp1.place": "Remote",
     "exp1.b1":
-      "<strong>Enterprise AI platform.</strong> Co-own the Claude Enterprise rollout across 30 campuses: SSO/SAML through Microsoft Entra ID, org-wide connector and tool-permission policies, and 15 custom Skills. I lead 2 of the 12 strategic initiatives tracked by the executive team.",
+      "<strong>Enterprise AI platform.</strong> Co-own the Claude Enterprise rollout across 30 campuses: SSO/SAML through Microsoft Entra ID, org-wide connector and tool-permission policies, and 15 custom Skills (the 8 course-design Skills passed 7 of 7 behavioral tests). I lead 2 of the 12 strategic initiatives tracked by the executive team.",
     "exp1.b2":
       "<strong>MCP integration layer.</strong> Built a SurveyMonkey MCP server and wired Microsoft 365 / SharePoint and n8n in as governed connectors, so agents work on live institutional data, starting with course-assessment dashboards drawn from 1,296 survey responses.",
     "exp1.b3":
       "<strong>Agents at institutional scale.</strong> Architected the Teach-Out accreditation agents over 30 campuses, 698 programs and 27,000+ student records, with a human approval gate at every stage. Leadership projects <strong>86% less staff effort and ~85% faster delivery</strong> than the manual process.",
     "exp1.b4":
-      "<strong>Evals & release governance.</strong> Governed the Bay6 AI Tutor's expansion, <strong>growing course coverage 400%+</strong> through CAB-gated releases to <strong>34% student adoption</strong>, and test vendor AI with 120+ structured cases. My audit of 211 transfers from a voice-AI pilot exposed a <strong>57% vs 93%</strong> completion gap (p&lt;0.001).",
+      "<strong>Evals & release governance.</strong> Governed the Bay6 AI Tutor's expansion, <strong>growing course coverage 400%+</strong> through CAB-gated releases to <strong>34% student adoption</strong>, and test vendor AI with 120+ structured cases. My audit of 211 transfers from a voice-AI pilot exposed a <strong>57% vs 93%</strong> completion gap (p&lt;0.001) and showed the vendor's log undercounted admissions handoffs (35.5% logged vs <strong>52%</strong> actual); after the fix, transfer success rose <strong>~15 points</strong>.",
     "exp1.b5":
       "<strong>Production agents.</strong> Shipped four agents on Copilot Studio / Power Automate that the Executive Committee estimates free up <strong>~2 FTEs of staff capacity</strong>, and lead their migration to the Claude Agent SDK + Microsoft Graph.",
     "exp1.board": "MCP connector layer",
@@ -418,7 +418,7 @@ const translations = {
     "exp3.b1":
       "<strong>Natural-language analytics.</strong> Built cubos-mcp, an MCP server (9 tools, 20 tests) that lets Claude and other agents query, explain, chart and export OLAP cubes in plain language, with an EXPLAIN-only mode that checks generated SQL before it runs.",
     "exp3.b2":
-      "<strong>Cube engine.</strong> Lead engineer on the OLAP cube engine: 86% of its commits since 2025 and ~60k lines, covering MDX-to-SQL translation, calculated measures, multi-tenant schemas and the materialized-view lifecycle.",
+      "<strong>Cube engine.</strong> Lead engineer on the OLAP cube engine: 86% of its commits since 2025 and ~60k lines, covering MDX-to-SQL translation, calculated measures, multi-tenant schemas and the materialized-view lifecycle. On the deployed server, a query that never finished <strong>now returns in 4.9 s</strong>.",
     "exp3.b3":
       "<strong>Client platform.</strong> Built Oficina Virtual (Next.js, next-auth) with multi-tenant access and SSO into self-hosted Apache Superset with per-dashboard roles; made analytics queries <strong>up to 96% faster</strong> and AG Grid parsing 82% faster.",
     "exp3.b4":
